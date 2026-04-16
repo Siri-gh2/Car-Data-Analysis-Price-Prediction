@@ -152,3 +152,7 @@ The dataset contains information about various cars, including:
 This project demonstrates how **data analysis combined with basic machine learning** can uncover meaningful insights and build predictive models. It highlights the importance of **data preprocessing, visualization, and interpretation** in real-world datasets.
 
 ---
+<img width="652" height="529" alt="Image" src="https://github.com/user-attachments/assets/e2c66556-b4ee-44be-9645-0fd563d9085f" />
+<img width="675" height="536" alt="Image" src="https://github.com/user-attachments/assets/8bde1122-3b51-4d88-8343-d07a729f8350" />
+<img width="692" height="470" alt="Image" src="https://github.com/user-attachments/assets/d63bf544-add9-45e8-adc2-621ee6558fde" />
+<img width="899" height="625" alt="Image" src="https://github.com/user-attachments/assets/6fb3411d-667a-4835-912d-90344003ba4b" />
